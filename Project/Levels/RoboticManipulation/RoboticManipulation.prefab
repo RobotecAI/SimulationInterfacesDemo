@@ -3918,67 +3918,6 @@
             "Id": "Entity_[500665139296]",
             "Name": "GI",
             "Components": {
-                "AZ::Render::EditorDiffuseProbeGridComponent": {
-                    "$type": "AZ::Render::EditorDiffuseProbeGridComponent",
-                    "Id": 18203751624908742752,
-                    "Controller": {
-                        "Configuration": {
-                            "ProbeSpacing": [
-                                0.5,
-                                0.5,
-                                0.30000001192092896
-                            ],
-                            "Extents": [
-                                10.0,
-                                10.0,
-                                4.821805953979492
-                            ],
-                            "AmbientMultiplier": 0.20000000298023224,
-                            "NumRaysPerProbe": 0,
-                            "EdgeBlendIbl": false,
-                            "TransparencyMode": 0,
-                            "EmissiveMultiplier": 5.400000095367432,
-                            "EditorMode": 1,
-                            "RuntimeMode": 1,
-                            "BakedIrradianceTextureRelativePath": "DiffuseProbeGrids/GI_6B97D93C-AF0E-4CD5-8CCE-C65F8563A707_Irradiance_lutrgba16f.dds",
-                            "BakedDistanceTextureRelativePath": "DiffuseProbeGrids/GI_89401C38-FA0A-4BA3-A166-D1F869F379D1_Distance_lutrg32f.dds",
-                            "BakedProbeDataTextureRelativePath": "DiffuseProbeGrids/GI_10397901-C8DF-4757-A2F4-646BD2A929FF_ProbeData_lutrgba16f.dds",
-                            "BakedIrradianceTextureAsset": {
-                                "assetId": {
-                                    "guid": "{303E901C-0248-5DC5-A855-6FB401A53C36}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/gi_6b97d93c-af0e-4cd5-8cce-c65f8563a707_irradiance_lutrgba16f.dds.streamingimage"
-                            },
-                            "BakedDistanceTextureAsset": {
-                                "assetId": {
-                                    "guid": "{D08BAEB3-42DD-5B9B-BBBA-328A9C10D87C}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/gi_89401c38-fa0a-4ba3-a166-d1f869f379d1_distance_lutrg32f.dds.streamingimage"
-                            },
-                            "BakedProbeDataTextureAsset": {
-                                "assetId": {
-                                    "guid": "{25937F3F-F2A7-522A-9FF4-CD8F8A7FE1CE}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/gi_10397901-c8df-4757-a2f4-646bd2a929ff_probedata_lutrgba16f.dds.streamingimage"
-                            },
-                            "VisualizationSphereRadius": 0.25
-                        }
-                    },
-                    "probeSpacingX": 0.5,
-                    "probeSpacingY": 0.5,
-                    "probeSpacingZ": 0.30000001192092896,
-                    "ambientMultiplier": 0.20000000298023224,
-                    "numRaysPerProbe": 0,
-                    "edgeBlendIbl": false,
-                    "transparencyMode": 0,
-                    "emissiveMultiplier": 5.400000095367432,
-                    "editorMode": 1,
-                    "runtimeMode": 1,
-                    "visualizationSphereRadius": 0.25
-                },
                 "EditorBoxShapeComponent": {
                     "$type": "EditorBoxShapeComponent",
                     "Id": 820970249172800358,
